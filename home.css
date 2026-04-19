@@ -1,0 +1,85 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* Top bar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: #1e293b;
+  align-items: center;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* Sidebar */
+.sidebar {
+  display: none;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  background: #1e293b;
+  width: 200px;
+  padding: 15px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  padding: 10px 0;
+  border-bottom: 1px solid #334155;
+}
+
+/* Profile dropdown */
+.dropdown {
+  display: none;
+  position: absolute;
+  right: 20px;
+  top: 60px;
+  background: #1e293b;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* Search */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 80px;
+}
+
+.search-box {
+  display: flex;
+  background: #1e293b;
+  padding: 12px 20px;
+  border-radius: 30px;
+  width: 60%;
+  align-items: center;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  flex: 1;
+  margin: 0 10px;
+  background: transparent;
+  color: white;
+}

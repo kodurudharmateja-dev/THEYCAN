@@ -1,0 +1,14 @@
+.badge {
+    background: gold;
+    color: black;
+    padding: 5px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.best {
+    border: 2px solid gold;
+    transform: scale(1.03);
+}

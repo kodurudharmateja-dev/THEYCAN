@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: black;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.intro-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Logo Animation */
+.logo {
+    font-size: 60px;
+    letter-spacing: 8px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+/* Tagline Animation */
+.tagline {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #aaa;
+    animation: fadeIn 3s ease-in-out;
+}
+
+/* Smooth fade */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
